@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GUSTWARD</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="view" width="1280" height="800"></canvas>
+
+  <div id="hud" class="hidden">
+    <div class="hud-row top-left">
+      <div class="capsule"><span class="k">ALT</span><span class="v" id="h-alt">412 m</span></div>
+      <div class="capsule"><span class="k">SPD</span><span class="v" id="h-spd">148 km/h</span></div>
+      <div class="capsule"><span class="k">HDG</span><span class="v" id="h-hdg">087&deg;</span></div>
+    </div>
+    <div class="hud-row top-right">
+      <div class="capsule dusk"><span class="k">DUSK</span><span class="v" id="h-dusk">02:41</span></div>
+      <div class="capsule"><span class="k">RINGS</span><span class="v" id="h-rings">3 / 7</span></div>
+      <div class="capsule score"><span class="k">SCORE</span><span class="v" id="h-score">1,840</span></div>
+    </div>
+    <div id="cargo-wrap">
+      <div class="cargo-label"><span id="h-cargo-name">CARGO · GLASS EELS</span><span id="h-cargo-pct">86%</span></div>
+      <div class="cargo-bar"><div id="h-cargo-fill"></div><div class="cargo-ticks"></div></div>
+      <div class="cargo-sub" id="h-cargo-sub">Fragile · every gust costs double</div>
+    </div>
+    <div id="route-strip">
+      <div class="route-names"><span id="r-from">GULL HARBOR</span><span id="r-mid">THREAD 7 RINGS</span><span id="r-to">KESTREL KEY</span></div>
+      <div class="route-track"><div class="route-fill" id="r-fill"></div><div class="route-plane" id="r-plane">&#9650;</div><div class="route-dots" id="r-dots"></div></div>
+    </div>
+    <div id="choice-chips" class="hidden">
+      <button class="chip danger" id="chip-push">PUSH THROUGH <b>+400</b><small>cargo &minus;20% · saves 45s</small></button>
+      <button class="chip safe" id="chip-divert">DIVERT TO VALLEY <b>SAFE</b><small>cargo safe · +45s to dusk</small></button>
+    </div>
+    <div id="toast" class="hidden"></div>
+  </div>
+
+  <div id="overlay"></div>
+  <div id="spec-strip">24 SORTIES &middot; 18 ROUTES &middot; 96 STAMPS &middot; RIDE THE GUST &middot; SPARE THE CARGO &middot; BEAT THE DUSK</div>
+  <button id="mute" title="Toggle sound (M)">SOUND ON</button>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
