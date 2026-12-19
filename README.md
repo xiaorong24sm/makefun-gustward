@@ -1,8 +1,8 @@
 # GUSTWARD — Ride the Gust, Spare the Cargo, Beat the Dusk: 24 sorties · 18 routes · 96 stamps
 
-![Competition](https://make.fun/badge/best-flight-game-20261219-1200.svg)
-![Entry](https://make.fun/badge/best-flight-game-20261219-1200/xiaorong24sm/makefun-gustward.svg)
-![Repo](https://make.fun/badge/repo/xiaorong24sm/makefun-gustward.svg)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/xiaorong24sm/makefun-gustward/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/xiaorong24sm/makefun-gustward/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 
 You are the dusk mail pilot of a coral-winged glider over a warm archipelago.
 Every sortie is the same bargain, priced on screen: thread the golden rings,
